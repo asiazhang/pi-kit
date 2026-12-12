@@ -181,5 +181,9 @@ export function parseCommandCodeQuotas(json: unknown): QuotaGauge[] | undefined 
 export const QUOTA_SOURCES: Record<string, QuotaSource> = {
 	"zai-coding-cn": { url: GLM_QUOTA_URL, parse: parseGlmQuotas },
 	"opencode-go": { url: GO_QUOTA_URL, parse: parseGoQuotas },
-	commandcode: { url: COMMANDCODE_CREDITS_URL, parse: parseCommandCodeQuotas },
+	// GOAT's own provider extension is gone — models come from the official
+	// @commandcode/pi-commandcode-provider package, whose id is `command-code`
+	// (hyphenated), so the key must match that. Its stored credential is the
+	// same key this endpoint takes.
+	"command-code": { url: COMMANDCODE_CREDITS_URL, parse: parseCommandCodeQuotas },
 }

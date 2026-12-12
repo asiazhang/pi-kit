@@ -5,6 +5,17 @@
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.21.0] - 2026-12-12
+
+### Removed
+
+- **commandcode**：删除自研 Command Code provider（`extensions/commandcode.ts`）——官方已发布 pi 扩展包 `@commandcode/pi-commandcode-provider`（运行时从网关拉模型列表、按模型自动路由 anthropic-messages / openai-responses / openai-completions），不再自己维护快照；provider 改由官方包提供，其 id 是 `command-code`（带连字符），旧 `commandcode` 名下的 key 需重新 `/login command-code` 或走 `CMD_API_KEY`
+
+### Changed
+
+- **coding-plan**：GOAT 配额窗口的 `QUOTA_SOURCES` 条目 key 从 `commandcode` 改为 `command-code`——官方包不提供配额显示，本包的 `/alpha/billing/credits` 轮询与窗口渲染继续生效，凭据经 pi 凭据系统按 `command-code` 解析（即官方包登录存的那把 key）
+- **tc-footer**：GOAT 模型 id 着色 key 同步改为 `command-code`，`scripts/footer-preview.mjs` 镜像同步；ADR `0005` 保持原文不动（历史记录，记录的端点与解析逻辑未变）
+
 ## [0.20.0] - 2026-11-21
 
 ### Added

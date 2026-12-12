@@ -63,7 +63,7 @@ const MODEL_COLORS = {
 	"tencent-copilot": "accent",
 	"zai-coding-cn": "thinkingXhigh",
 	"opencode-go": "syntaxVariable",
-	commandcode: "syntaxVariable",
+	"command-code": "syntaxVariable",
 }
 
 /** Mirror of SPEED_TIERS in extensions/tc-footer/speed.ts — keep in sync. */
@@ -442,7 +442,7 @@ const cases = [
 		"high",
 		"main",
 		goat(16, 0, 20),
-		"commandcode",
+		"command-code",
 	],
 	[
 		"Command Code GOAT 5h 88% (one window in alarm, the other healthy)",
@@ -452,7 +452,7 @@ const cases = [
 		"high",
 		"main",
 		goat(88, 0, 20),
-		"commandcode",
+		"command-code",
 	],
 ]
 
