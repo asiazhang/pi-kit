@@ -9,8 +9,11 @@
  * Then select a `tencent-copilot/<model>` entry via /model.
  *
  * Model snapshot and gateway quirks verified against the live gateway
- * on 2026-11-21 (earlier entries 2026-11-09, 2026-11-04, 2026-10-26,
- * 2026-10-12, 2026-10-08, 2026-09-10 and 2026-08-18). Hy4 went GA: the entry
+ * on 2026-12-24 (earlier entries 2026-11-21, 2026-11-09, 2026-11-04,
+ * 2026-10-26, 2026-10-12, 2026-10-08, 2026-09-10 and 2026-08-18).
+ * Hy4.1 Flash (`hy4.1-flash`) and Kimi K3.2 Flash (`kimi-k3.2-flash`) added
+ * 2026-12-24: chunk `model` echoes the requested id verbatim (no `-ioa`
+ * suffix). Hy4 went GA: the entry
  * points at `hy4`, the production id (chunk `model` field echoes `hy4-ioa`);
  * the legacy `hy4-preview-ioa` id still answers but is the retired preview
  * name. Hy4 Flash (`hy4-flash`) added 2026-11-09: chunk `model` echoes
@@ -105,8 +108,10 @@ const SNAPSHOT: Array<[string, string, number, number, boolean, "all" | null]> =
 	["minimax-m3-ioa", "MiniMax M3", 512000, 48000, true, "all"],
 	["kimi-k3-ioa", "Kimi K3", 1000000, 32000, true, "all"],
 	["kimi-k3.1-pro-highspeed", "Kimi K3.1 Pro Highspeed", 1000000, 384000, true, "all"],
+	["kimi-k3.2-flash", "Kimi K3.2 Flash", 1000000, 384000, true, "all"],
 	["hy4", "Hy4", 1000000, 384000, true, "all"],
 	["hy4-flash", "Hy4 Flash", 1000000, 384000, true, "all"],
+	["hy4.1-flash", "Hy4.1 Flash", 1000000, 384000, true, "all"],
 	["deepseek-v4.1-flash-ioa", "DeepSeek V4.1 Flash", 1000000, 384000, true, "all"],
 	["deepseek-v4-pro-ioa", "DeepSeek V4 Pro", 1000000, 384000, true, "all"],
 ]
