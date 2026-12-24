@@ -5,6 +5,12 @@
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.22.0] - 2026-12-24
+
+### Added
+
+- **tencent-copilot**：新增模型 Hy4.1 Flash（`hy4.1-flash`）与 Kimi K3.2 Flash（`kimi-k3.2-flash`）——均 1M 上下文 / 384K 输出，2026-12-24 网关实测：全档 `reasoning_effort`、图片输入、2M `max_tokens`、约 92 万字符长上下文、工具调用均通过；chunk `model` 字段原样回显请求 id（无 `-ioa` 后缀，`hy4.1-flash-ioa`、`kimi-k3.2-flash-ioa` 等变体不可用）
+
 ## [0.21.0] - 2026-12-12
 
 ### Removed
